@@ -28,3 +28,10 @@ One of the most difficult parts of the package to navigate will be the interacti
 * Hosted documentation with Sphinx and Read the Docs
 * Testing infrastructure with pytest
 * Automatic builds, tests, and docs tests on Travis CI
+
+## Downloading the Data
+
+* **Biggest problem**: how to download the data? how should it be distributed?
+* Always allow for a local copy that is already there through rc setting
+* Download automatically at import if it can't be found
+* Updating??? Store file hashes, check at each import, update HDF5 as needed (or optionally do not)
