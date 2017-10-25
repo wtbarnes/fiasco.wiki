@@ -9,7 +9,7 @@ Subclass of `IonBase` and provides all methods for calculating derived quantitie
 ### `Element` (somewhat implemented)
 This object provides a logical grouping of `Ion` objects. The `Element` object should be implemented with a string and a particular temperature. Then, the element can be indexed, using either integers or strings, to construct ion objects. Note that in its current conception, `Element` does not store instances of `Ion`, but merely provides a convenient interface for creating `Ion` instances.
 
-### `IonGroup` and `ElementGroup` (not yet implemented)
+### `IonCollection` (not yet implemented)
 Several calculations can take input from multiple ions (and thus elements), including:
 
 * radiative losses
